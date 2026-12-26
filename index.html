@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-title" content="Block Blitz">
 <meta name="theme-color" content="#1b1446">
 <link rel="apple-touch-icon" href="icon-180.png">
-<title>Block Blitz</title>
+<meta name="robots" content="noindex, nofollow"><title>Block Blitz</title>
 <style>
   :root { --cell: 40px; --bg0: #3a2b8f; --bg1: #241a5c; --bg2: #120c33; --ink: #fff7ff; --gold: #ffd25a; --board: #17104a; --rim: #3b2f8f; --sq: #241b63; --sqline: #2e2475; --card1: #3a2b8f; --card2: #241a5c; --cardrim: #5a4bc0; --font: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif; }
   body.gothic { --bg0: #2a1420; --bg1: #140b12; --bg2: #050407; --ink: #efe6dc; --gold: #d8c08a; --board: #0d0a10; --rim: #3a2230; --sq: #17121c; --sqline: #241a28; --card1: #24141e; --card2: #0f0a10; --cardrim: #6b2340; --font: "Iowan Old Style", "Palatino", Georgia, serif; }
@@ -197,7 +197,7 @@ window.addEventListener('error', e => { const d = document.getElementById('err')
 window.addEventListener('unhandledrejection', e => { const d = document.getElementById('err'); d.style.display = 'block'; d.textContent = 'Oops: ' + (e.reason && e.reason.message || e.reason); });
 </script>
 <script>
-// Block Blitz: an ad-free block puzzle for Margot and Manon. No ads, no links out, no tracking.
+// Block Blitz: an ad-free block puzzle. No ads, no links out, no tracking.
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const N = 8;
